@@ -1,0 +1,75 @@
+{% extends 'base.html'%}
+{% block content %}
+
+<h1>Nauczyciele</h1>
+```html
+<table id="lista-nauczycieli">
+    <thead>
+        <tr>
+            <th>Imię</th>
+            <th>Nazwisko</th>
+            <th>Stanowisko</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td>Anna</td><td>Matysek</td><td>Dyrektor szkoły, nauczyciel języka polskiego</td></tr>
+        <tr><td>Małgorzata</td><td>Dubil</td><td>Wicedyrektor, nauczyciel matematyki</td></tr>
+        <tr><td>Dariusz</td><td>Grabek</td><td>Wicedyrektor</td></tr>
+        <tr><td>Beata</td><td>Siczek</td><td>Pedagog</td></tr>
+        <tr><td>Patrycja</td><td>Jaworska</td><td>Psycholog, nauczyciel</td></tr>
+        <tr><td>Jacek</td><td>Górski</td><td>Pedagog specjalny</td></tr>
+        <tr><td>Anna</td><td>Białecka</td><td>Nauczyciel wychowania fizycznego</td></tr>
+        <tr><td>Wojciech</td><td>Błaszczak</td><td>Nauczyciel przedmiotów zawodowych samochodowych</td></tr>
+        <tr><td>Dorota</td><td>Bukowska</td><td>Nauczyciel geografii</td></tr>
+        <tr><td>Marcin</td><td>Cajzer</td><td>Nauczyciel praktycznej nauki zawodu</td></tr>
+        <tr><td>Karol</td><td>Czapla</td><td>Nauczyciel przedmiotów zawodowych informatycznych</td></tr>
+        <tr><td>Piotr</td><td>Ćwikliński</td><td>Nauczyciel informatyki</td></tr>
+        <tr><td>Anna</td><td>Dacka</td><td>Nauczyciel przedmiotów zawodowych gastronomicznych</td></tr>
+        <tr><td>Lech</td><td>Daniel</td><td>Nauczyciel informatyki</td></tr>
+        <tr><td>Michał</td><td>Dąbrowski</td><td>Nauczyciel matematyki</td></tr>
+        <tr><td>Robert</td><td>Duma</td><td>Nauczyciel przedmiotów zawodowych</td></tr>
+        <tr><td>Renata</td><td>Garbacz</td><td>Nauczyciel przedmiotów zawodowych gastronomicznych</td></tr>
+        <tr><td>Walentyna</td><td>Gnatiuk</td><td>Nauczyciel języka angielskiego</td></tr>
+        <tr><td>Krzysztof</td><td>Górski</td><td>Nauczyciel przedmiotów zawodowych</td></tr>
+        <tr><td>Paweł</td><td>Gumiela</td><td>Nauczyciel przedmiotów zawodowych informatycznych</td></tr>
+        <tr><td>Andrzej</td><td>Iwaniak</td><td>Nauczyciel</td></tr>
+        <tr><td>Marta</td><td>Iwaniak</td><td>Nauczyciel-bibliotekarz</td></tr>
+        <tr><td>Izabela</td><td>Jarocha</td><td>Nauczyciel matematyki</td></tr>
+        <tr><td>Kamil</td><td>Józefczak</td><td>Nauczyciel przedmiotów zawodowych samochodowych</td></tr>
+        <tr><td>Marta</td><td>Kalicka</td><td>Nauczyciel praktycznej nauki zawodu</td></tr>
+        <tr><td>Beata</td><td>Kamińska</td><td>Nauczyciel języka polskiego</td></tr>
+        <tr><td>Mieczysław</td><td>Kamiński</td><td>Nauczyciel podstaw przedsiębiorczości</td></tr>
+        <tr><td>Anna</td><td>Kasprzak-Czerwiec</td><td>Nauczyciel matematyki</td></tr>
+        <tr><td>Wojciech</td><td>Kowalski</td><td>Nauczyciel wychowania fizycznego</td></tr>
+        <tr><td>Agnieszka</td><td>Kwiatkowska</td><td>Nauczyciel języka polskiego</td></tr>
+        <tr><td>Krzysztof</td><td>Landos</td><td>Nauczyciel przedmiotów zawodowych</td></tr>
+        <tr><td>Dorota</td><td>Maj</td><td>Nauczyciel języka niemieckiego</td></tr>
+        <tr><td>Elżbieta</td><td>Maj</td><td>Nauczyciel przedmiotów zawodowych gastronomicznych</td></tr>
+        <tr><td>Michał</td><td>Mularczyk</td><td>Nauczyciel wychowania fizycznego</td></tr>
+        <tr><td>Katarzyna</td><td>Pietrak</td><td>Nauczyciel przedmiotów zawodowych fryzjerskich</td></tr>
+        <tr><td>Anna</td><td>Plak</td><td>Nauczyciel biologii</td></tr>
+        <tr><td>Mariusz</td><td>Plewik</td><td>Nauczyciel wychowania fizycznego</td></tr>
+        <tr><td>Rafał</td><td>Pruszkowski</td><td>Nauczyciel matematyki i biologii</td></tr>
+        <tr><td>Katarzyna</td><td>Sidorowska</td><td>Nauczyciel języka polskiego</td></tr>
+        <tr><td>Anna</td><td>Sierpińska</td><td>Nauczyciel języka angielskiego</td></tr>
+        <tr><td>Lidia</td><td>Skraińska</td><td>Nauczyciel chemii i informatyki</td></tr>
+        <tr><td>Adam</td><td>Skraiński</td><td>Nauczyciel historii i WOS-u</td></tr>
+        <tr><td>Jacek</td><td>Skubik</td><td>Nauczyciel przedmiotów zawodowych samochodowych</td></tr>
+        <tr><td>Anna</td><td>Słotwińska-Jakubowska</td><td>Nauczyciel fizyki i chemii</td></tr>
+        <tr><td>Magdalena</td><td>Solis</td><td>Nauczyciel języka angielskiego</td></tr>
+        <tr><td>Agata</td><td>Stachyra</td><td>Nauczyciel języka niemieckiego</td></tr>
+        <tr><td>Karolina</td><td>Sudół</td><td>Nauczyciel języka angielskiego</td></tr>
+        <tr><td>Konrad</td><td>Szlachta</td><td>Nauczyciel religii</td></tr>
+        <tr><td>Magdalena</td><td>Szpyra</td><td>Nauczyciel języka angielskiego</td></tr>
+        <tr><td>Paweł</td><td>Szymański</td><td>Nauczyciel religii</td></tr>
+        <tr><td>Justyna</td><td>Ślusarska</td><td>Nauczyciel geografii</td></tr>
+        <tr><td>Michał</td><td>Wasil</td><td>Nauczyciel historii</td></tr>
+        <tr><td>Maria</td><td>Wieczerzak</td><td>Nauczyciel przedmiotów zawodowych fryzjerskich</td></tr>
+        <tr><td>Małgorzata</td><td>Witek</td><td>Nauczyciel biologii</td></tr>
+        <tr><td>Eliza</td><td>Wójcik</td><td>Nauczyciel języka polskiego</td></tr>
+        <tr><td>Grzegorz</td><td>Zagajewski</td><td>Nauczyciel historii i WOS-u</td></tr>
+        <tr><td>Marcin</td><td>Zagozdon</td><td>Nauczyciel przedmiotów zawodowych gastronomicznych</td></tr>
+    </tbody>
+</table>
+```
+{% endblock %}

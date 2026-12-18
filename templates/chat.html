@@ -1,0 +1,22 @@
+{% extends 'base.html' %} {% block content %}
+
+{# To jest komentarz szablonu. Widać go tylko w tym pliku, przeglądarka go nie dostanie. #}
+{# Linia na górze znaczy: weź stronę base.html i wstaw poniższy kod w jej blok "content". #}
+
+<h1>Chat</h1>
+
+{# id to unikalna nazwa elementu. JavaScript szuka po niej: querySelector("#chatbot") #}
+<form id="chatbot">
+  <div class="mb-3 form-field">
+    {# Puste miejsce na rozmowę. Wiadomości wstawia tu static/js/app.js #}
+    <div id="chat_content"></div>
+    <textarea id="chat_input" name="chat_input"></textarea>
+    <label for="chat_input">Prompt</label>
+  </div>
+  <button type="submit" class="btn-solid theme-primary">Wyślij</button>
+</form>
+
+{# Pamięć rozmowy. Typ application/json oznacza, że to dane, a nie kod do uruchomienia. #}
+{# Na początku jest pusta lista []. Po odświeżeniu strony historia znów jest pusta. #}
+<script id="chat_history" type="application/json">[]</script>
+{% endblock %}
